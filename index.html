@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Sofia Pães e Doces | Criciúma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rammetto+One&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cafe:#2b1710;--cafe2:#3d2318;--rosa:#e8508f;--rosa2:#f7c6d9;--creme:#fbf2e4;--oliva:#3f4a2b;--massa:#e9b86a;--tx:#2b1710}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Sora',system-ui,sans-serif;color:var(--tx);background:var(--creme);line-height:1.55;font-size:16px;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Rammetto One',serif;font-weight:400;line-height:1.08}
+.w{max-width:1100px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;font:700 16px 'Sora';text-decoration:none;border-radius:6px;background:var(--rosa);color:#fff}
+.btn.alt{background:transparent;border:2px solid var(--creme);color:var(--creme)}
+.lab{font:700 12px 'Sora';letter-spacing:.14em;text-transform:uppercase;color:#a3205a;margin-bottom:14px;display:block}
+.esc .lab{color:var(--rosa2)}
+.esc{background:var(--cafe);color:var(--creme)}
+/* topo */
+.topo{padding:0;background:var(--cafe);color:var(--creme)}
+.topo .pic{aspect-ratio:4/3.4;overflow:hidden}
+.topo .pic img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:40px 22px 56px;max-width:620px}
+.topo h1{font-size:clamp(40px,11vw,76px);margin-bottom:20px;color:var(--rosa2)}
+.topo p{font-size:18px;margin-bottom:28px;max-width:30em}
+.bt{display:flex;flex-wrap:wrap;gap:14px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 22px;background:var(--cafe);color:var(--creme)}
+.nav b{font:400 18px 'Rammetto One'}
+.nav .btn{min-height:44px;padding:0 18px;font-size:14px}
+@media(min-width:860px){.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:620px}.topo .pic{aspect-ratio:auto;order:2}.topo .tx{align-self:center;padding:60px 48px 60px max(22px,calc(50vw - 550px))}}
+.faixa{background:var(--rosa);color:#fff;padding:22px 14px;text-align:center;font:700 15px 'Sora'}
+.faixa b{font:400 24px 'Rammetto One';margin-right:10px}
+/* vitrine */
+.vit h2,.gal h2,.dep h2,.hor h2,.duv h2{font-size:clamp(30px,8vw,46px);margin-bottom:12px}
+.vit .intro{margin-bottom:40px;max-width:34em}
+.it{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:34px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 0 rgba(43,23,16,.1)}
+.it .pic{aspect-ratio:4/3.4;overflow:hidden}
+.it .pic img{width:100%;height:100%;object-fit:cover}
+.it .in{padding:26px 24px 30px}
+.it h3{font-size:28px;margin-bottom:10px;color:#a3205a}
+.it p{margin-bottom:20px}
+.it .btn{min-height:48px;font-size:15px}
+@media(min-width:860px){.it{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.it:nth-child(odd) .pic{order:2}.it .pic{aspect-ratio:auto;min-height:420px}.it .in{align-self:center;padding:40px}}
+/* frase */
+.fr{background:var(--rosa);color:#fff;text-align:center;padding:96px 0}
+.fr p{font:400 clamp(30px,8vw,56px)/1.15 'Rammetto One';max-width:16em;margin:0 auto}
+/* casa */
+.casa .g{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.casa h2{font-size:clamp(30px,8vw,46px);margin-bottom:18px;color:var(--rosa2)}
+.casa p{margin-bottom:14px;font-size:17px}
+.casa .pic{border-radius:10px;overflow:hidden}
+.casa .pic img{width:100%;height:auto;max-height:640px;object-fit:cover}
+@media(min-width:860px){.casa .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:56px}}
+/* galeria */
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.gal .gr .pic{aspect-ratio:3/4;overflow:hidden;border-radius:8px}
+.gal .gr .pic img{width:100%;height:100%;object-fit:cover}
+.gal .gr .pic:nth-child(3n+1){grid-column:span 2;aspect-ratio:16/10}
+@media(min-width:860px){.gal .gr{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .gr .pic:nth-child(3n+1){grid-column:auto;aspect-ratio:3/4}}
+/* depoimento */
+.dep{background:var(--oliva);color:var(--creme)}
+.dep .lab{color:#f1d7a0}
+.dep blockquote{font-size:clamp(17px,4.6vw,21px);line-height:1.65;max-width:40em;margin-bottom:24px;white-space:pre-line}
+.dep cite{font:700 15px 'Sora';font-style:normal;color:#f1d7a0}
+/* pedido */
+.ped{background:var(--rosa2)}
+.ped h2{font-size:clamp(30px,8vw,46px);margin-bottom:12px}
+[data-pedido]{background:#fff;padding:28px 22px;border-radius:10px;max-width:640px;margin-top:26px}
+[data-pedido] fieldset{border:0;padding:0;margin-bottom:18px}
+[data-pedido] legend{font:700 16px 'Sora';margin-bottom:12px}
+[data-pedido] label:has(input[type=checkbox]){display:flex;align-items:center;padding:10px 16px;margin-bottom:8px;border:2px solid var(--cafe);border-radius:6px;font-weight:600}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--cafe);color:var(--creme)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--rosa);outline-offset:2px}
+[data-pedido] input[type=text]{border:2px solid var(--cafe);border-radius:6px;padding:10px 14px;margin:8px 0 16px;font-family:inherit;background:#fff;color:var(--tx)}
+[data-pedido] [data-msg]{background:var(--creme);padding:14px;border-radius:6px;margin-bottom:18px;font-size:15px}
+[data-pedido] .btn{width:100%}
+/* duvidas */
+.duv details{border-top:2px solid var(--cafe);padding:18px 0}
+.duv details:last-child{border-bottom:2px solid var(--cafe)}
+.duv summary{font:700 17px 'Sora';cursor:pointer;min-height:44px;display:flex;align-items:center}
+.duv details p{padding-top:8px;max-width:38em}
+.duv .l{max-width:760px}
+/* horario */
+.hor .g{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+.hor h2{color:var(--rosa2)}
+.hor ul{list-style:none;padding:0}
+.hor li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(251,242,228,.25)}
+.hor address{font-style:normal;font-size:18px;margin:14px 0 24px}
+@media(min-width:860px){.hor .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:var(--cafe);color:#d9c4b5;text-align:center;padding:30px 22px 110px;font-size:14px;border-top:1px solid rgba(251,242,228,.15)}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+@media(min-width:860px){.fixo{display:none}footer{padding-bottom:30px}}
+</style></head><body>
+<header class="nav"><b>Sofia Pães e Doces</b><a class="btn" data-btn data-botao-topo href="https://wa.me/5548999447478?text=Oi%2C%20Sofia!%20Vim%20pelo%20site." target="_blank" rel="noopener">Pedir no WhatsApp</a></header>
+<main>
+<div class="topo">
+ <div class="pic" data-entra="foto"><div class="pic"><img src="img/hero.jpg" alt="Bolo rosa com flores de chantilly" width="1080" height="1320"></div></div>
+ <div class="tx">
+  <h1 data-abre="0">Do café da manhã ao bolo da festa</h1>
+  <p data-abre="1">Sonho, pastel, bolo confeitado e cupcake saindo da vitrine da Sofia, em Criciúma. Monte o pedido aqui e mande pelo WhatsApp.</p>
+  <div class="bt" data-cta-topo data-abre="2"><a class="btn" data-btn href="#pedido">Montar meu pedido</a><a class="btn alt" data-btn href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</div>
+<div class="faixa"><b>4,6</b> nota no Google, com 248 avaliações</div>
+
+<section class="vit" id="vitrine"><div class="w">
+ <span class="lab">A vitrine</span><h2>O que sai do balcão</h2>
+ <p class="intro">Cinco clássicos para escolher e pedir. Os valores e o que tem hoje, a gente passa na conversa.</p>
+ <article class="it" data-entra="sobe"><div class="pic"><img src="img/sonho.jpg" alt="Sonho com cobertura e calda de chocolate" loading="lazy" width="1200" height="1148"></div><div class="in"><h3>Sonho</h3><p>Para o café da manhã ou da tarde, com a xícara do lado. Chega com cobertura e fio de chocolate.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5548999447478?text=Oi%2C%20Sofia!%20Vim%20pelo%20site%20e%20quero%20um%20sonho.">Pedir sonho</a></div></article>
+ <article class="it" data-entra="sobe"><div class="pic"><img src="img/bolo.jpg" alt="Bolo confeitado com chantilly e confeitos" loading="lazy" width="1200" height="940"></div><div class="in"><h3>Bolo confeitado</h3><p>Para o aniversário que não pode passar em branco, ou para o domingo em família. Chantilly e confeitos por cima.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5548999447478?text=Oi%2C%20Sofia!%20Vim%20pelo%20site%20e%20quero%20um%20bolo%20confeitado.">Pedir bolo</a></div></article>
+ <article class="it" data-entra="sobe"><div class="pic"><img src="img/pastel.jpg" alt="Pastéis dourados com suco de laranja" loading="lazy" width="1200" height="1030"></div><div class="in"><h3>Pastel</h3><p>Para o lanche que resolve a tarde, com um suco gelado do lado. Dourado e crocante.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5548999447478?text=Oi%2C%20Sofia!%20Vim%20pelo%20site%20e%20quero%20pastel.">Pedir pastel</a></div></article>
+ <article class="it" data-entra="sobe"><div class="pic"><img src="img/rosa.jpg" alt="Bolo rosa decorado com flores" loading="lazy" width="1200" height="1070"></div><div class="in"><h3>Bolo rosa de flores</h3><p>Para presentear, para a data especial, para a mesa que merece um bolo bonito. Flores feitas à mão em chantilly.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5548999447478?text=Oi%2C%20Sofia!%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20rosa%20de%20flores.">Pedir bolo rosa</a></div></article>
+ <article class="it" data-entra="sobe"><div class="pic"><img src="img/cup.jpg" alt="Cupcake com cobertura rosa" loading="lazy" width="1000" height="1310"></div><div class="in"><h3>Cupcake</h3><p>Para levar um agrado para casa ou para o escritório. Cobertura rosa com raspas de chocolate.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5548999447478?text=Oi%2C%20Sofia!%20Vim%20pelo%20site%20e%20quero%20cupcake.">Pedir cupcake</a></div></article>
+</div></section>
+
+<section class="fr"><div class="w"><p data-palavras>Café na xícara, doce na vitrine e lanche para qualquer hora do dia.</p></div></section>
+
+<section class="casa esc"><div class="w g">
+ <div data-entra="sobe"><span class="lab">A casa</span><h2>Passa aqui, serve-se e senta</h2>
+ <p>A padaria abre cedo, às 6h da manhã, de segunda a sábado, e fecha só às 20h30. No domingo tem dois turnos.</p>
+ <p>Quem já foi fala do ambiente arrumado, da variedade e do café. Tem mesa para sentar e vitrine para escolher.</p>
+ <a class="btn" data-btn href="#hora">Ver horário e endereço</a></div>
+ <div class="pic" data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Balcão e vitrine da padaria por dentro" loading="lazy" width="1050" height="1200"></div></div>
+</div></section>
+
+<section class="gal"><div class="w">
+ <span class="lab">Da vitrine</span><h2>Tudo com cara de quero</h2>
+ <div class="gr">
+  <div class="pic"><img src="img/cafe.jpg" alt="Duas xícaras de café na mesa" loading="lazy" width="1200" height="990"></div>
+  <div class="pic"><img src="img/bolo2.jpg" alt="Bolo confeitado de perto" loading="lazy" width="1000" height="750"></div>
+  <div class="pic"><img src="img/pastel2.jpg" alt="Pastel dourado de perto" loading="lazy" width="1100" height="800"></div>
+  <div class="pic"><img src="img/flores.jpg" alt="Flores de chantilly no bolo rosa" loading="lazy" width="800" height="700"></div>
+  <div class="pic"><img src="img/cup2.jpg" alt="Cupcake de perto" loading="lazy" width="900" height="800"></div>
+  <div class="pic"><img src="img/vitrine.jpg" alt="Vitrine de pães e salgados" loading="lazy" width="1200" height="520"></div>
+ </div>
+</div></section>
+
+<section class="dep"><div class="w">
+ <span class="lab">Quem deu 5 estrelas</span>
+ <blockquote>“Excelente.
+A padaria atende em amplo horário, com grande diversidade de produtos.
+Ambiente impecável.
+Lanches saborosos.
+Nos deslocamos do centro para comer aqui, mesmo tendo parado em outras três padarias no caminho.
+O croissant doce estava muito bom, o dogão, bem recheado e cremoso. Café na medida e até o da máquina é bom.
+Somos clientes a algum tempo, e voltamos sempre que temos oportunidade.
+Um detalhe que não poderia deixar passar. O ambiente está ainda melhor com o ambiente self service e a musiquinha no estilo jazz sessentista que tocava de fundo.”</blockquote>
+ <cite>Rafa P., no Google</cite>
+</div></section>
+
+<section class="ped" id="pedido"><div class="w">
+ <span class="lab">Monte o pedido</span><h2>O que vai hoje?</h2>
+ <p>Marque o que quer e mande pelo WhatsApp. A Sofia responde com o que tem e o valor.</p>
+ <form data-pedido="5548999447478" data-oi="Oi, Sofia! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>Escolha os itens</legend>
+   <label><input type="checkbox" value="sonho" checked>Sonho</label>
+   <label><input type="checkbox" value="bolo confeitado">Bolo confeitado</label>
+   <label><input type="checkbox" value="pastel">Pastel</label>
+   <label><input type="checkbox" value="bolo rosa de flores">Bolo rosa de flores</label>
+   <label><input type="checkbox" value="cupcake">Cupcake</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Sofia! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5548999447478" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="duv"><div class="w l">
+ <span class="lab">Dúvidas</span><h2>Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque os itens no formulário acima e toque em Enviar no WhatsApp. A conversa abre com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, no WhatsApp.</p></details>
+ <details><summary>Que horas vocês abrem?</summary><p>De segunda a sábado, das 6h às 20h30. No domingo, das 7h às 12h e das 14h30 às 19h30.</p></details>
+ <details><summary>Onde fica?</summary><p>Av. Universitária, 2720, bairro São Sebastião, em Criciúma (SC).</p></details>
+ <details><summary>Tem entrega? Faz encomenda?</summary><p>Pergunte no WhatsApp, a Sofia responde na hora.</p></details>
+</div></section>
+
+<section class="hor esc" id="hora"><div class="w g">
+ <div><span class="lab">Horário</span><h2>Aberto cedo, fecha tarde</h2>
+ <ul><li><span>Segunda a sábado</span><b>6h às 20h30</b></li><li><span>Domingo</span><b>7h às 12h e 14h30 às 19h30</b></li></ul></div>
+ <div><span class="lab">Endereço</span><h2>Vem tomar um café</h2>
+ <address>Av. Universitária, 2720<br>São Sebastião, Criciúma, SC<br>88807-000</address>
+ <a class="btn" data-btn target="_blank" rel="noopener" href="https://maps.google.com/?cid=6076968505613366715">Abrir no mapa</a></div>
+</div></section>
+</main>
+<footer>Sofia Pães e Doces · Criciúma, SC · WhatsApp (48) 99944-7478</footer>
+<div class="fixo" id="fixo"><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5548999447478?text=Oi%2C%20Sofia!%20Vim%20pelo%20site.">Pedir no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script>
+</body></html>
